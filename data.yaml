@@ -1,0 +1,9 @@
+# YOLO Training Dataset Configuration
+
+path: C:\Users\dhruv\OneDrive\Desktop\Attendance System\yolov8_env\yolov8_custom_model\auto_label_project\dataset
+
+train: train/images
+val: val/images
+
+nc: 2
+names: ["person", "face"]
